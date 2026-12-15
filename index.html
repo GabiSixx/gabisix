@@ -1,150 +1,380 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Para Giselle 💗</title>
+    <meta name="description" content="GABI SIXX - Gaming, tecnología y comunidad.">
+    <title>GABI SIXX | Official</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    <link rel="stylesheet" href="style.css">
 
-        body {
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            overflow: hidden;
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #160b20, #35152e, #170d27);
-            color: white;
-        }
-
-        .card {
-            width: 90%;
-            max-width: 430px;
-            padding: 45px 25px;
-            text-align: center;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255,255,255,0.15);
-            border-radius: 25px;
-            box-shadow: 0 0 40px rgba(255, 70, 150, 0.2);
-            backdrop-filter: blur(12px);
-            z-index: 2;
-        }
-
-        .heart {
-            font-size: 65px;
-            margin-bottom: 20px;
-            animation: latido 1.3s infinite;
-        }
-
-        h1 {
-            font-size: 32px;
-            color: #ff8cbd;
-            margin-bottom: 15px;
-        }
-
-        p {
-            color: #f4dce9;
-            font-size: 17px;
-            margin-bottom: 25px;
-        }
-
-        button {
-            padding: 14px 28px;
-            border: none;
-            border-radius: 30px;
-            background: #ff5c9b;
-            color: white;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        button:hover {
-            transform: scale(1.08);
-            background: #ff83b3;
-        }
-
-        #sorpresa {
-            display: none;
-            margin-top: 25px;
-            color: #ffb3d0;
-            font-size: 19px;
-            line-height: 1.5;
-        }
-
-        .floating {
-            position: absolute;
-            bottom: -50px;
-            color: #ff78ad;
-            animation: subir linear infinite;
-            opacity: 0.6;
-            pointer-events: none;
-        }
-
-        @keyframes latido {
-            50% { transform: scale(1.15); }
-        }
-
-        @keyframes subir {
-            to {
-                transform: translateY(-110vh) rotate(360deg);
-                opacity: 0;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <main class="card">
-        <div class="heart">💗</div>
+    <div class="background-glow"></div>
 
-        <h1>Luisianny...</h1>
+    <!-- NAVBAR -->
+    <header class="navbar">
 
-        <p>Que te digo?</p>
+        <a href="#inicio" class="logo">GABI <span>SIXX</span></a>
 
-        <button onclick="mostrarSorpresa()">
-            Presióname 💗
+        <nav class="nav-links" id="navLinks">
+            <a href="#inicio" data-i18n="navHome">Inicio</a>
+            <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+            <a href="#servicios" data-i18n="navServices">Servicios</a>
+            <a href="#redes" data-i18n="navSocial">Redes sociales</a>
+        </nav>
+
+        <div class="nav-actions">
+            <select id="languageSelect" class="language-select" aria-label="Seleccionar idioma">
+                <option value="es">🇪🇸 ES</option>
+                <option value="en">🇺🇸 EN</option>
+            </select>
+
+            <a href="#redes" class="nav-button" data-i18n="contact">Contáctame</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+            ☰
         </button>
 
-        <div id="sorpresa">
-            Como estas? 💗
-            <br>
-            ATT: alguien en secreto bb
-        </div>
+    </header>
+
+
+    <!-- INICIO -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content reveal">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span data-i18n="welcome">BIENVENIDO A GABI SIXX SHOP</span>
+                </div>
+
+                <h1>
+                    SHOP<br>
+                    <span>GabiSIXX!.</span>
+                </h1>
+
+                <p data-i18n="heroDescription">
+                    Explora un espacio dedicado al gaming, la tecnología y los proyectos digitales.
+                    Descubre novedades, conecta con la comunidad y conoce lo que tenemos para ti.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn-primary" data-i18n="explore">
+                        Explorar proyectos
+                    </a>
+
+                    <a href="#redes" class="btn-secondary" data-i18n="joinCommunity">
+                        Unirme a la comunidad
+                    </a>
+                </div>
+
+                <div class="hero-info">
+
+                    <div>
+                        <strong>Fluck iOS</strong>
+                        <span data-i18n="projectOne">Proyecto destacado</span>
+                    </div>
+
+                    <div>
+                        <strong>External iOS</strong>
+                        <span data-i18n="projectTwo">Proyecto digital</span>
+                    </div>
+
+                    <div>
+                        <strong>Monite iOS</strong>
+                        <span data-i18n="projectThree">Más novedades</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual reveal">
+
+                <div class="visual-circle"></div>
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+                        <span>GABI SIXX</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <div class="controller">🎮</div>
+
+                    <h2 data-i18n="visualTitle">
+                        LOS MEJORES CHEATS PARA MÓVILES
+                    </h2>
+
+                    <p data-i18n="visualDescription">
+                        Gaming, tecnología y comunidad en un solo lugar.
+                    </p>
+
+                    <div class="visual-line"></div>
+
+                    <div class="visual-bottom">
+                        <span>〻Boss - gabixnll</span>
+                        <span>GABI SIXX © 2026</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROYECTOS -->
+        <section class="section" id="proyectos">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow" data-i18n="projectsEyebrow">NUESTROS PROYECTOS</span>
+
+                <h2>
+                    <span data-i18n="projectsTitle">MIS</span>
+                    <span>PROJECTS</span>
+                </h2>
+
+                <p data-i18n="projectsDescription">
+                    Conoce algunos de nuestros proyectos y novedades.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <article class="project-card featured reveal">
+
+                    <div class="project-icon">⚡</div>
+
+                    <span class="card-number">01 / PROJECT</span>
+
+                    <h3>Fluck iOS</h3>
+
+                    <p data-i18n="fluckDescription">
+                        Descubre nuestro proyecto Fluck iOS y mantente al tanto de sus novedades.
+                    </p>
+
+                    <a href="https://discord.gg/RSVe925Gma" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="discover">Descubrir</span> →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card reveal">
+
+                    <div class="project-icon">🎯</div>
+
+                    <span class="card-number">02 / PROJECT</span>
+
+                    <h3>External iOS</h3>
+
+                    <p data-i18n="externalDescription">
+                        Conoce External iOS, uno de los proyectos que forman parte de GABI SIXX.
+                    </p>
+
+                    <a href="https://discord.gg/RSVe925Gma" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="discover">Descubrir</span> →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card reveal">
+
+                    <div class="project-icon">🚀</div>
+
+                    <span class="card-number">03 / PROJECT</span>
+
+                    <h3>Monite iOS</h3>
+
+                    <p data-i18n="moniteDescription">
+                        Explora Monite iOS y descubre las novedades de este proyecto.
+                    </p>
+
+                    <a href="https://discord.gg/RSVe925Gma" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="discover">Descubrir</span> →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section class="section" id="servicios">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow" data-i18n="servicesEyebrow">NUESTRO UNIVERSO</span>
+
+                <h2>
+                    <span data-i18n="servicesTitle">MI</span>
+                    <span>UNIVERSE</span>
+                </h2>
+
+                <p data-i18n="servicesDescription">
+                    Un espacio creado para compartir, explorar y conectar.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <article class="feature reveal">
+
+                    <span>💻</span>
+
+                    <div>
+                        <h3 data-i18n="featureOneTitle">Experiencia moderna</h3>
+
+                        <p data-i18n="featureOneDescription">
+                            Una experiencia digital con un diseño moderno y una identidad propia.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="feature reveal">
+
+                    <span>🌐</span>
+
+                    <div>
+                        <h3 data-i18n="featureTwoTitle">Comunidad</h3>
+
+                        <p data-i18n="featureTwoDescription">
+                            Conecta con otras personas y forma parte de nuestra comunidad.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="feature reveal">
+
+                    <span>⚡</span>
+
+                    <div>
+                        <h3 data-i18n="featureThreeTitle">Innovación</h3>
+
+                        <p data-i18n="featureThreeDescription">
+                            Siempre explorando nuevas ideas, herramientas y proyectos.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="feature reveal">
+
+                    <span>🎨</span>
+
+                    <div>
+                        <h3 data-i18n="featureFourTitle">Creatividad</h3>
+
+                        <p data-i18n="featureFourDescription">
+                            Un espacio donde la creatividad y la tecnología se encuentran.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- REDES SOCIALES -->
+        <section class="community" id="redes">
+
+            <span class="eyebrow" data-i18n="communityEyebrow">FORMA PARTE DE NOSOTROS</span>
+
+            <h2>
+                <span data-i18n="communityTitle">ÚNETE A LA</span>
+                <span>COMMUNITY</span>
+            </h2>
+
+            <p data-i18n="communityDescription">
+                Síguenos en nuestras redes sociales y mantente conectado con GABI SIXX.
+            </p>
+
+
+            <div class="social-links">
+
+                <a class="social whatsapp"
+                   href="https://wa.me/18090000000"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>✆</span>
+                    WhatsApp
+
+                </a>
+
+
+                <a class="social"
+                   href="https://discord.gg/RSVe925Gma"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>💬</span>
+                    Discord
+
+                </a>
+
+
+                <a class="social instagram"
+                   href="https://instagram.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span>◎</span>
+                    Instagram
+
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <script>
-        function mostrarSorpresa() {
-            document.getElementById("sorpresa").style.display = "block";
-        }
 
-        function crearCorazon() {
-            const corazon = document.createElement("div");
+    <!-- FOOTER -->
+    <footer>
 
-            corazon.className = "floating";
-            corazon.textContent = "💗";
-            corazon.style.left = Math.random() * 100 + "vw";
-            corazon.style.animationDuration = (4 + Math.random() * 5) + "s";
-            corazon.style.fontSize = (15 + Math.random() * 25) + "px";
+        <p>
+            © 2026 Gabi SIXX!. <span data-i18n="rights">Todos los derechos reservados.</span>
+            <br>
+            Dev -
+            <a href="https://www.instagram.com/10.alfrdo_?evlk=MThrNnF0dmw5Ynlraw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                @z1nglerr!
+            </a>
+        </p>
 
-            document.body.appendChild(corazon);
+        <a href="#inicio" data-i18n="backTop">Volver arriba ↑</a>
 
-            setTimeout(() => {
-                corazon.remove();
-            }, 9000);
-        }
+    </footer>
 
-        setInterval(crearCorazon, 500);
-    </script>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
